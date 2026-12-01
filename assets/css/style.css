@@ -536,3 +536,8 @@ main {
   margin: var(--space-2) auto;
   display: block;
 }
+
+/* Hide content until translations are applied (see lang-preload.js) */
+html.i18n-loading body {
+  visibility: hidden;
+}

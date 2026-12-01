@@ -95,8 +95,9 @@ export async function initI18n() {
   // Declare the language only after its texts are on the page; otherwise keep the English fallback.
   if (!loaded) currentLang = 'en';
   setHtmlLang(currentLang);
-
   markActiveLangButtons();
+  document.documentElement.classList.remove('i18n-loading');
+
   applyLangToLinks();
 
   document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
