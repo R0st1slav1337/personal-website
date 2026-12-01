@@ -29,9 +29,6 @@
     "menu": "Menu"
   },
   "lang": {
-    "kk": "ҚАЗ",
-    "ru": "РУС",
-    "en": "ENG",
     "aria": "Site language"
   },
   "footer": {
@@ -59,7 +56,8 @@
         "title": "Interests",
         "text": "Sports, cars, games and music."
       }
-    }
+    },
+    "photoAlt": "Photo of Rostislav"
   },
   "education": {
     "title": "Education & Plans",
@@ -120,14 +118,15 @@
     "title": "Projects",
     "gametracker": {
       "name": "GameTracker",
-      "text": "Team course project. [TODO: one-line description]",
-      "tech": "Tech: HTML, CSS, JavaScript",
-      "link": "GitHub profile"
+      "text": "Team course project: browse a video game library from the RAWG API, rate and review games, and keep a personal list (completed / playing / want to play).",
+      "tech": "Tech: Angular, Django REST Framework, SQLite, RAWG API",
+      "link": "GitHub repository"
     },
     "doctor": {
       "name": "Online Doctor Appointment System",
-      "text": "Team semester project; my role: Application & Development. [TODO: one-line description and link]",
-      "tech": "Tech: [TODO: list technologies]"
+      "text": "Team semester project; my role: Application & Development. Patients book appointments with doctors of different specialties and can cancel or reschedule them.",
+      "tech": "Tech: Angular, Django REST Framework, PostgreSQL",
+      "link": "GitHub repository"
     },
     "unreal": {
       "name": "Unreal Engine course project",
@@ -186,11 +185,13 @@
       "p2": "The contact form does not store your data; it only opens your own email app.",
       "p3": "The selected language is saved in your browser so the site opens in the same language next time.",
       "p4": "Photos of other people are published only with their permission."
-    }
+    },
+    "channels": "Contact"
   },
   "notfound": {
     "title": "Page not found",
     "text": "The page you are looking for does not exist or has moved.",
-    "go": "Go to the home page:"
+    "go": "Go to the home page:",
+    "photoAlt": "Rostislav in a helmet, searching for the missing page"
   }
 }

@@ -15,6 +15,8 @@ export function initContact() {
   if (!form) return;
 
   loadMessages();
+  // Error texts are kept in the HTML only as translation sources; hide them until validation fails.
+  form.querySelectorAll('.error').forEach((el) => { el.textContent = ''; });
 
   const nameField = form.querySelector('#name');
   const emailField = form.querySelector('#email');

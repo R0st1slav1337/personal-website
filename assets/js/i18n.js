@@ -38,6 +38,11 @@ function applyTranslations(dict) {
     if (typeof value === 'string') el.setAttribute('aria-label', value);
   });
 
+  document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+    const value = getTranslation(dict, el.dataset.i18nAlt);
+    if (typeof value === 'string') el.setAttribute('alt', value);
+  });
+
   document.querySelectorAll('a[data-i18n-href]').forEach((a) => {
     a.href = a.dataset.i18nHref;
   });
@@ -79,7 +84,7 @@ export async function initI18n() {
   setHtmlLang(currentLang);
 
   try {
-    const response = await fetch(`i18n/${currentLang}.json`);
+    const response = await fetch(`/i18n/${currentLang}.json`);
     if (response.ok) {
       applyTranslations(await response.json());
     }

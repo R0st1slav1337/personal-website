@@ -8,7 +8,7 @@ A static, multilingual (Kazakh / Russian / English) personal website for Rostisl
 index.html          Home (hero + section cards)
 education.html      Education & Plans
 studies.html        University courses
-projects.html       Projects (with TODO markers)
+projects.html       Projects
 interests.html      Interests
 contact.html        Contact form + Privacy statement
 404.html            Custom not-found page

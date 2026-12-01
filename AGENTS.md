@@ -32,7 +32,7 @@ README.md AGENTS.md LICENSE
 - Language detection order: `?lang=` param → `localStorage["lang"]` → `en`. Switching reloads the same page with `?lang=xx`.
 - All internal links carry `data-internal` and get the current `?lang=` appended by `assets/js/i18n.js`.
 - External links open in a new tab with `rel="noopener noreferrer"`.
-- Mark unfinished content with a visible `[TODO]` badge so it is easy to find.
+- No placeholder or TODO text in released content.
 - Never include: phone number, home address, student ID, date of birth, grades, documents, fake achievements, lorem ipsum.
 
 ## Commands
