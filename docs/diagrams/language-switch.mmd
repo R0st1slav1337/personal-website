@@ -1,0 +1,28 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant P as Page (studies.html)
+    participant I as i18n.js
+    participant S as localStorage
+    participant H as InfinityFree server
+
+    V->>B: Open studies.html?lang=ru
+    B->>H: GET /studies.html (HTTPS)
+    H-->>B: HTML + style.css + i18n.js
+    B->>I: Run on page load
+    I->>I: Read ?lang=ru from URL
+    I->>H: GET /i18n/ru.json
+    H-->>I: Russian texts
+    I->>P: Replace all data-i18n texts, set html lang="ru"
+    V->>P: Click "ҚАЗ" in the language switcher
+    P->>S: Save lang = "kk"
+    P->>B: Load studies.html?lang=kk
+    B->>I: Run on page load
+    I->>H: GET /i18n/kk.json
+    alt JSON loaded
+        H-->>I: Kazakh texts
+        I->>P: Replace texts, set html lang="kk"
+    else JSON failed to load
+        I->>P: Keep English text from HTML
+    end
+    P-->>V: Same page shown in Kazakh

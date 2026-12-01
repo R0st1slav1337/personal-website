@@ -1,0 +1,27 @@
+flowchart LR
+    subgraph Client["Visitor's browser"]
+        Pages["HTML pages<br/>index, education, studies,<br/>projects, interests, contact, 404"]
+        CSS["style.css<br/>layout, colours, responsive rules"]
+        I18N["i18n.js<br/>choose, load and apply language"]
+        NAV["nav.js<br/>mobile menu"]
+        FORM["contact.js<br/>validation, mailto link"]
+        LS[("localStorage<br/>selected language")]
+    end
+    subgraph Host["InfinityFree hosting (HTTPS)"]
+        HT[".htaccess<br/>HTTPS redirect, 404, UTF-8"]
+        JSON[("i18n/en.json, ru.json, kk.json")]
+        IMG[("assets/img")]
+    end
+    Mail["Visitor's mail app"]
+    GH["GitHub repositories"]
+
+    Pages --> CSS
+    Pages --> I18N
+    Pages --> NAV
+    Pages --> FORM
+    I18N --> JSON
+    I18N <--> LS
+    Pages --> IMG
+    FORM --> Mail
+    Pages -. project links .-> GH
+    HT -. serves .-> Pages

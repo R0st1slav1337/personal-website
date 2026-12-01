@@ -12,16 +12,20 @@ projects.html       Projects
 interests.html      Interests
 contact.html        Contact form + Privacy statement
 404.html            Custom not-found page
-.htaccess          HTTPS redirect, 404 route, UTF-8, caching
+.htaccess           HTTPS redirect, 404 route, UTF-8, security headers, cache revalidation
 i18n/en.json        English strings
 i18n/ru.json        Russian strings
 i18n/kk.json        Kazakh strings
 assets/css/style.css
+assets/js/main.js   Single entry point for every page (no inline scripts, needed for the CSP)
+assets/js/lang-preload.js  Hides the page until KK/RU texts are applied (no English flash)
 assets/js/i18n.js   Language detection, JSON loading, link rewriting
 assets/js/nav.js    Mobile menu toggle
 assets/js/contact.js Form validation + mailto compose
-assets/img/profile.jpg  Placeholder photo (replace with a real one)
+assets/img/profile.jpg     Author photo (400x400, EXIF removed)
+assets/img/404-helmet.jpg  Author photo used on the 404 page
 public/favicon.svg
+docs/diagrams/      Mermaid sources: language-switch.mmd (sequence), components.mmd (component)
 ```
 
 ## Run locally
@@ -41,6 +45,8 @@ Then open the printed local URL in a browser. Use `?lang=kk|ru|en` to test langu
 3. Make sure hidden files such as `.htaccess` are uploaded too.
 4. Visit your domain over HTTPS; HTTP traffic is redirected automatically.
 
+Live site: https://krivenko-r.gamer.gd (InfinityFree free subdomain; HTTPS by the host's system-wide certificate).
+
 ## Fonts and licenses
 
 | Font       | Used for              | License                          |
@@ -48,15 +54,20 @@ Then open the printed local URL in a browser. Use `?lang=kk|ru|en` to test langu
 | Mr Dafoe   | Logo / name, 404 code | SIL Open Font License 1.10       |
 | Montserrat | Headings and body     | SIL Open Font License 1.10       |
 
-Both fonts are loaded from Google Fonts. The favicon is an original inline SVG in `public/favicon.svg` (this project, MIT). The profile photo placeholder is generated locally; replace `assets/img/profile.jpg` with your own photo.
+Both fonts are loaded from Google Fonts. The favicon is an original inline SVG in `public/favicon.svg` (this project, MIT). Both photos are the author's own (Krivenko Rostislav), published with his consent. No icon library is used; the menu icon is the Unicode character ☰.
 
 ## Language handling
 
 - Priority: `?lang=` URL parameter → `localStorage` key `lang` → `en`.
-- All translatable text uses `data-i18n` keys; `data-i18n-placeholder` and `data-i18n-aria` cover attributes.
+- All translatable text uses `data-i18n` keys; `data-i18n-placeholder`, `data-i18n-aria` and `data-i18n-alt` cover attributes.
 - The three JSON files must always contain exactly the same keys.
 - English text is also hard-coded in the HTML as a no-JS fallback.
-- The chosen language is stored in the browser's localStorage (no cookies).
+- The language chosen with the switcher is stored in the browser's localStorage (no cookies); a `?lang=` link shows its language without overwriting that choice.
+
+## Security
+
+- `.htaccess` sends Content-Security-Policy, X-Content-Type-Options, X-Frame-Options and Referrer-Policy headers.
+- No inline scripts, no secrets in the repository, no server-side form handling (the form opens the visitor's mail app).
 
 ## License
 
