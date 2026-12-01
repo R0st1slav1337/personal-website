@@ -184,7 +184,8 @@
       "p1": "This website does not use cookies for tracking, analytics or advertising.",
       "p2": "The contact form does not store your data; it only opens your own email app.",
       "p3": "The selected language is saved in your browser so the site opens in the same language next time.",
-      "p4": "Photos of other people are published only with their permission."
+      "p4": "Photos of other people are published only with their permission.",
+      "p5": "Fonts are loaded from Google Fonts, so your browser sends a request (including your IP address) to Google."
     },
     "channels": "Contact"
   },

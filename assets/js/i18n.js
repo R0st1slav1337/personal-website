@@ -81,16 +81,20 @@ export function applyLangToLinks() {
 
 export async function initI18n() {
   currentLang = detectLang();
-  setHtmlLang(currentLang);
 
+  let loaded = false;
   try {
     const response = await fetch(`/i18n/${currentLang}.json`);
     if (response.ok) {
       applyTranslations(await response.json());
+      loaded = true;
     }
   } catch (err) {
     console.warn('i18n: falling back to inline English text', err);
   }
+  // Declare the language only after its texts are on the page; otherwise keep the English fallback.
+  if (!loaded) currentLang = 'en';
+  setHtmlLang(currentLang);
 
   markActiveLangButtons();
   applyLangToLinks();

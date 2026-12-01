@@ -48,7 +48,11 @@ export function initContact() {
     setError(emailField, form.querySelector('#email-error'), emailError);
     setError(messageField, form.querySelector('#message-error'), messageError);
 
-    if (nameError || emailError || messageError) return;
+    if (nameError || emailError || messageError) {
+      const firstInvalid = form.querySelector('[aria-invalid="true"]');
+      if (firstInvalid) firstInvalid.focus();
+      return;
+    }
 
     const subject = `Website message from ${name}`;
     const body = `${message}\n\n${name}\n${email}`;

@@ -83,6 +83,7 @@
           <p data-i18n="contact.privacy.p2">The contact form does not store your data; it only opens your own email app.</p>
           <p data-i18n="contact.privacy.p3">The selected language is saved in your browser so the site opens in the same language next time.</p>
           <p data-i18n="contact.privacy.p4">Photos of other people are published only with their permission.</p>
+          <p data-i18n="contact.privacy.p5">Fonts are loaded from Google Fonts, so your browser sends a request (including your IP address) to Google.</p>
         </article>
       </section>
     </div>
@@ -97,12 +98,6 @@
     <p>&copy; 2026 Rostislav K.</p>
   </footer>
 
-  <script type="module">
-    import { initI18n } from './assets/js/i18n.js';
-    import { initNav } from './assets/js/nav.js';
-    import { initContact } from './assets/js/contact.js';
-    initNav();
-    initI18n().then(initContact);
-  </script>
+  <script type="module" src="assets/js/main.js"></script>
 </body>
 </html>
