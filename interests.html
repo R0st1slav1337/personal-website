@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title.interests">Interests — Rostislav K.</title>
+  <meta name="description" data-i18n="meta.description.interests" content="Interests of Rostislav: sports, cars, games, music and synthwave.">
+  <link rel="icon" type="image/svg+xml" href="public/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" data-internal>Rostislav K.</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.menu">
+        <span data-i18n="nav.menu">Menu</span> &#9776;
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" data-internal data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-internal data-i18n="nav.education">Education</a></li>
+          <li><a href="studies.html" data-internal data-i18n="nav.studies">Studies</a></li>
+          <li><a href="projects.html" data-internal data-i18n="nav.projects">Projects</a></li>
+          <li><a href="interests.html" data-internal aria-current="page" data-i18n="nav.interests">Interests</a></li>
+          <li><a href="contact.html" data-internal data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-aria="lang.aria" aria-label="Site language">
+        <button class="lang-btn" data-lang-btn="kk" aria-pressed="false">ҚАЗ</button>
+        <button class="lang-btn" data-lang-btn="ru" aria-pressed="false">РУС</button>
+        <button class="lang-btn" data-lang-btn="en" aria-pressed="true">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title" data-i18n="interests.title">Interests</h1>
+
+    <section class="section-block" aria-label="Interests">
+      <article class="card">
+        <h2 data-i18n="interests.sports.title">Sports before university</h2>
+        <p data-i18n="interests.sports.text">Swimming, athletics and boxing.</p>
+      </article>
+      <article class="card">
+        <h2 data-i18n="interests.hobby.title">Cars and computers</h2>
+        <p data-i18n="interests.hobby.text">Cars, computer games and computers in general.</p>
+      </article>
+      <article class="card">
+        <h2 data-i18n="interests.music.title">Music</h2>
+        <p data-i18n="interests.music.text">Pop-punk and emo, post-hardcore and metalcore, alternative rock, heavy and power metal, melodic hard rock, synthwave / retrowave.</p>
+        <p data-i18n="interests.music.fav">Favourite artist: Magic Dance.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="https://github.com/R0st1slav1337" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a>
+      <a href="mailto:rastik2020@mail.ru" data-i18n="footer.email">Email</a>
+      <a href="contact.html" data-internal data-i18n="footer.privacy">Privacy</a>
+    </div>
+    <p>&copy; 2026 Rostislav K.</p>
+  </footer>
+
+  <script type="module">
+    import { initI18n } from './assets/js/i18n.js';
+    import { initNav } from './assets/js/nav.js';
+    initNav();
+    initI18n();
+  </script>
+</body>
+</html>

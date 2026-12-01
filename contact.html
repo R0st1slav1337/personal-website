@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title.contact">Contact &amp; Privacy — Rostislav K.</title>
+  <meta name="description" data-i18n="meta.description.contact" content="How to contact Rostislav and how this website handles privacy.">
+  <link rel="icon" type="image/svg+xml" href="public/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" data-internal>Rostislav K.</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.menu">
+        <span data-i18n="nav.menu">Menu</span> &#9776;
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" data-internal data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-internal data-i18n="nav.education">Education</a></li>
+          <li><a href="studies.html" data-internal data-i18n="nav.studies">Studies</a></li>
+          <li><a href="projects.html" data-internal data-i18n="nav.projects">Projects</a></li>
+          <li><a href="interests.html" data-internal data-i18n="nav.interests">Interests</a></li>
+          <li><a href="contact.html" data-internal aria-current="page" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-aria="lang.aria" aria-label="Site language">
+        <button class="lang-btn" data-lang-btn="kk" aria-pressed="false">ҚАЗ</button>
+        <button class="lang-btn" data-lang-btn="ru" aria-pressed="false">РУС</button>
+        <button class="lang-btn" data-lang-btn="en" aria-pressed="true">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title" data-i18n="contact.title">Contact &amp; Privacy</h1>
+
+    <div class="contact-layout">
+      <section class="section-block" aria-labelledby="contact-channels">
+        <article class="card">
+          <h2 id="contact-channels" data-i18n="contact.title">Contact &amp; Privacy</h2>
+          <p><strong data-i18n="contact.email.label">Email</strong><br>
+          <a href="mailto:rastik2020@mail.ru">rastik2020@mail.ru</a></p>
+          <p><strong data-i18n="contact.github.label">GitHub</strong><br>
+          <a href="https://github.com/R0st1slav1337" target="_blank" rel="noopener noreferrer">github.com/R0st1slav1337</a></p>
+        </article>
+
+        <article class="card">
+          <h2 data-i18n="contact.form.heading">Send a message</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="name" data-i18n="contact.form.nameLabel">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required
+                     data-i18n-placeholder="contact.form.name.placeholder" placeholder="Your name">
+              <p class="error" id="name-error" aria-live="polite" data-i18n="contact.form.name.error">Please enter your name.</p>
+            </div>
+            <div class="form-field">
+              <label for="email" data-i18n="contact.form.emailLabel">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required
+                     data-i18n-placeholder="contact.form.email.placeholder" placeholder="you@example.com">
+              <p class="error" id="email-error" aria-live="polite" data-i18n="contact.form.email.error">Please enter a valid email address.</p>
+            </div>
+            <div class="form-field">
+              <label for="message" data-i18n="contact.form.messageLabel">Message</label>
+              <textarea id="message" name="message" required
+                        data-i18n-placeholder="contact.form.message.placeholder" placeholder="Write your message here"></textarea>
+              <p class="error" id="message-error" aria-live="polite" data-i18n="contact.form.message.error">The message must be at least 10 characters long.</p>
+            </div>
+            <button type="submit" class="btn" data-i18n="contact.form.submit">Open email app</button>
+            <p class="form-note" data-i18n="contact.form.note">Submitting the form opens your own email app. Nothing is stored or sent to a server.</p>
+          </form>
+        </article>
+      </section>
+
+      <section class="section-block" aria-labelledby="privacy-heading">
+        <article class="card">
+          <h2 id="privacy-heading" data-i18n="contact.privacy.heading">Privacy</h2>
+          <p data-i18n="contact.privacy.p1">This website does not use cookies for tracking, analytics or advertising.</p>
+          <p data-i18n="contact.privacy.p2">The contact form does not store your data; it only opens your own email app.</p>
+          <p data-i18n="contact.privacy.p3">The selected language is saved in your browser so the site opens in the same language next time.</p>
+          <p data-i18n="contact.privacy.p4">Photos of other people are published only with their permission.</p>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="https://github.com/R0st1slav1337" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a>
+      <a href="mailto:rastik2020@mail.ru" data-i18n="footer.email">Email</a>
+      <a href="contact.html" data-internal data-i18n="footer.privacy">Privacy</a>
+    </div>
+    <p>&copy; 2026 Rostislav K.</p>
+  </footer>
+
+  <script type="module">
+    import { initI18n } from './assets/js/i18n.js';
+    import { initNav } from './assets/js/nav.js';
+    import { initContact } from './assets/js/contact.js';
+    initNav();
+    initI18n().then(initContact);
+  </script>
+</body>
+</html>

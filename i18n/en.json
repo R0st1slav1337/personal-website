@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "title": {
+      "404": "Page not found — Rostislav K.",
+      "home": "Rostislav K. — Home",
+      "education": "Education & Plans — Rostislav K.",
+      "studies": "Studies — Rostislav K.",
+      "projects": "Projects — Rostislav K.",
+      "interests": "Interests — Rostislav K.",
+      "contact": "Contact & Privacy — Rostislav K."
+    },
+    "description": {
+      "404": "This page was not found.",
+      "home": "Personal website of Rostislav, a 3rd-year Information Systems student at KBTU in Almaty: education, studies, projects and interests.",
+      "education": "Education path and plans of Rostislav: KBTU in Almaty, NIS Karaganda, Gymnasium No. 93, and future goals.",
+      "studies": "University courses of Rostislav: programming, algorithms, databases, web development and more.",
+      "projects": "Projects of Rostislav: course and semester projects in game tracking, doctor appointments and Unreal Engine.",
+      "interests": "Interests of Rostislav: sports, cars, games, music and synthwave.",
+      "contact": "How to contact Rostislav and how this website handles privacy."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "education": "Education",
+    "studies": "Studies",
+    "projects": "Projects",
+    "interests": "Interests",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "lang": {
+    "kk": "ҚАЗ",
+    "ru": "РУС",
+    "en": "ENG",
+    "aria": "Site language"
+  },
+  "footer": {
+    "github": "GitHub",
+    "email": "Email",
+    "privacy": "Privacy"
+  },
+  "home": {
+    "hero": {
+      "line": "Hi, I'm Rostislav — a 3rd-year Information Systems student at KBTU in Almaty.",
+      "line2": "I like computers, cars and games, and I'm learning to build software step by step.",
+      "cta": "View projects"
+    },
+    "cards": {
+      "heading": "Explore the site",
+      "education": {
+        "title": "Education",
+        "text": "Schools and university, plus my plans for the future."
+      },
+      "projects": {
+        "title": "Projects",
+        "text": "Course and semester projects I have worked on."
+      },
+      "interests": {
+        "title": "Interests",
+        "text": "Sports, cars, games and music."
+      }
+    }
+  },
+  "education": {
+    "title": "Education & Plans",
+    "kbtu": {
+      "title": "KBTU — Bachelor's in Information Systems",
+      "text": "Kazakh-British Technical University (KBTU), Almaty — currently in the 3rd year."
+    },
+    "nis": {
+      "title": "Nazarbayev Intellectual School (NIS), Karaganda",
+      "text": "Studied in grades 7–12."
+    },
+    "gym": {
+      "title": "Gymnasium No. 93 (now named after Shakarim), Karaganda",
+      "text": "Studied in grades 1–6."
+    },
+    "plans": {
+      "title": "Plans",
+      "text": "To continue with a master's degree abroad, or in Kazakhstan, and to build a career in software development and information systems."
+    }
+  },
+  "studies": {
+    "title": "Studies",
+    "intro": "Courses I have taken at KBTU.",
+    "linear": {
+      "title": "Linear Algebra for Engineers",
+      "text": "Vectors, matrices and linear systems used in engineering problems."
+    },
+    "discrete": {
+      "title": "Discrete Structures",
+      "text": "Logic, sets, relations, graphs and combinatorics for computer science."
+    },
+    "pp1": {
+      "title": "Programming Principles 1",
+      "text": "Basics of programming in Python."
+    },
+    "pp2": {
+      "title": "Programming Principles 2",
+      "text": "Continued Python practice with larger programs."
+    },
+    "alg": {
+      "title": "Algorithms and Data Structures",
+      "text": "Classic data structures, sorting, searching and complexity."
+    },
+    "db": {
+      "title": "Databases",
+      "text": "Relational design and SQL (PostgreSQL)."
+    },
+    "web": {
+      "title": "Web Development",
+      "text": "Building websites with HTML, CSS and JavaScript."
+    },
+    "oop": {
+      "title": "Object-Oriented Programming and Design",
+      "text": "Classes, inheritance and design principles."
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "gametracker": {
+      "name": "GameTracker",
+      "text": "Team course project. [TODO: one-line description]",
+      "tech": "Tech: HTML, CSS, JavaScript",
+      "link": "GitHub profile"
+    },
+    "doctor": {
+      "name": "Online Doctor Appointment System",
+      "text": "Team semester project; my role: Application & Development. [TODO: one-line description and link]",
+      "tech": "Tech: [TODO: list technologies]"
+    },
+    "unreal": {
+      "name": "Unreal Engine course project",
+      "text": "My own game levels built with Blueprints in Unreal Engine.",
+      "tech": "Tech: Unreal Engine, Blueprints",
+      "nolink": "No public link"
+    }
+  },
+  "interests": {
+    "title": "Interests",
+    "sports": {
+      "title": "Sports before university",
+      "text": "Swimming, athletics and boxing."
+    },
+    "hobby": {
+      "title": "Cars and computers",
+      "text": "Cars, computer games and computers in general."
+    },
+    "music": {
+      "title": "Music",
+      "text": "Pop-punk and emo, post-hardcore and metalcore, alternative rock, heavy and power metal, melodic hard rock, synthwave / retrowave.",
+      "fav": "Favourite artist: Magic Dance."
+    }
+  },
+  "contact": {
+    "title": "Contact & Privacy",
+    "email": {
+      "label": "Email"
+    },
+    "github": {
+      "label": "GitHub"
+    },
+    "form": {
+      "heading": "Send a message",
+      "name": {
+        "placeholder": "Your name",
+        "error": "Please enter your name."
+      },
+      "email": {
+        "placeholder": "you@example.com",
+        "error": "Please enter a valid email address."
+      },
+      "message": {
+        "placeholder": "Write your message here",
+        "error": "The message must be at least 10 characters long."
+      },
+      "submit": "Open email app",
+      "note": "Submitting the form opens your own email app. Nothing is stored or sent to a server.",
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "messageLabel": "Message"
+    },
+    "privacy": {
+      "heading": "Privacy",
+      "p1": "This website does not use cookies for tracking, analytics or advertising.",
+      "p2": "The contact form does not store your data; it only opens your own email app.",
+      "p3": "The selected language is saved in your browser so the site opens in the same language next time.",
+      "p4": "Photos of other people are published only with their permission."
+    }
+  },
+  "notfound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has moved.",
+    "go": "Go to the home page:"
+  }
+}

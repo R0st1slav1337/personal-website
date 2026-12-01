@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title.404">Page not found — Rostislav K.</title>
+  <meta name="description" data-i18n="meta.description.404" content="This page was not found.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="public/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" data-internal>Rostislav K.</a>
+      <div class="lang-switch" role="group" data-i18n-aria="lang.aria" aria-label="Site language">
+        <button class="lang-btn" data-lang-btn="kk" aria-pressed="false">ҚАЗ</button>
+        <button class="lang-btn" data-lang-btn="ru" aria-pressed="false">РУС</button>
+        <button class="lang-btn" data-lang-btn="en" aria-pressed="true">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="error-page">
+      <p class="error-code">404</p>
+      <h1 data-i18n="notfound.title">Page not found</h1>
+      <p data-i18n="notfound.text">The page you are looking for does not exist or has moved.</p>
+      <p data-i18n="notfound.go">Go to the home page:</p>
+      <p class="footer-links">
+        <a href="index.html?lang=kk">ҚАЗ</a>
+        <a href="index.html?lang=ru">РУС</a>
+        <a href="index.html?lang=en">ENG</a>
+      </p>
+    </section>
+  </main>
+
+  <script type="module">
+    import { initI18n } from './assets/js/i18n.js';
+    initI18n();
+  </script>
+</body>
+</html>
