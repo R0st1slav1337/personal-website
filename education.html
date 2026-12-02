@@ -40,24 +40,40 @@
   <main>
     <h1 class="page-title" data-i18n="education.title">Education &amp; Plans</h1>
 
-    <div class="section-block">
-      <article class="card">
-        <h2 id="edu-kbtu" data-i18n="education.kbtu.title">KBTU — Bachelor's in Information Systems</h2>
-        <p data-i18n="education.kbtu.text">Kazakh-British Technical University (KBTU), Almaty — currently in the 3rd year.</p>
-      </article>
-      <article class="card">
-        <h2 id="edu-nis" data-i18n="education.nis.title">Nazarbayev Intellectual School (NIS), Karaganda</h2>
-        <p data-i18n="education.nis.text">Studied in grades 7–12.</p>
-      </article>
-      <article class="card">
-        <h2 id="edu-gym" data-i18n="education.gym.title">Gymnasium No. 93 (now named after Shakarim), Karaganda</h2>
-        <p data-i18n="education.gym.text">Studied in grades 1–6.</p>
-      </article>
-      <article class="card">
-        <h2 id="edu-plans" data-i18n="education.plans.title">Plans</h2>
-        <p data-i18n="education.plans.text">To continue with a master's degree abroad, or in Kazakhstan, and to build a career in software development and information systems.</p>
-      </article>
-    </div>
+    <ol class="timeline" data-i18n-aria="education.timelineAria" aria-label="Education timeline">
+      <li class="timeline-item tl-past">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <article class="card">
+          <p class="tl-period" data-i18n="education.gym.period">2013–2018 · Grades 1–6</p>
+          <h2 data-i18n="education.gym.title">Gymnasium No. 93 (now named after Shakarim), Karaganda</h2>
+          <p data-i18n="education.gym.text">Studied in grades 1–6.</p>
+        </article>
+      </li>
+      <li class="timeline-item tl-past">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <article class="card">
+          <p class="tl-period" data-i18n="education.nis.period">2018–2024 · Grades 7–12</p>
+          <h2 data-i18n="education.nis.title">Nazarbayev Intellectual School (NIS), Karaganda</h2>
+          <p data-i18n="education.nis.text">Studied in grades 7–12.</p>
+        </article>
+      </li>
+      <li class="timeline-item tl-now">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <article class="card">
+          <p class="tl-period" data-i18n="education.kbtu.period">2024 – now · 3rd year</p>
+          <h2 data-i18n="education.kbtu.title">KBTU — Bachelor's in Information Systems</h2>
+          <p data-i18n="education.kbtu.text">Kazakh-British Technical University (KBTU), Almaty — currently in the 3rd year.</p>
+        </article>
+      </li>
+      <li class="timeline-item tl-future">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <article class="card">
+          <p class="tl-period" data-i18n="education.plans.period">Next</p>
+          <h2 data-i18n="education.plans.title">Plans</h2>
+          <p data-i18n="education.plans.text">To continue with a master's degree abroad, or in Kazakhstan, and to build a career in software development and information systems.</p>
+        </article>
+      </li>
+    </ol>
   </main>
 
   <footer class="site-footer">

@@ -768,3 +768,304 @@ html.i18n-loading body {
     font-size: 0.8rem;
   }
 }
+
+/* ---------- Education: neon timeline ---------- */
+
+.timeline {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 2.25rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 0.7rem;
+  width: 3px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, var(--color-magenta) 0%, var(--color-pink) 45%, var(--color-cyan) 75%, transparent 100%);
+  box-shadow: 0 0 10px rgba(255, 42, 109, 0.6);
+  transform-origin: top;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: var(--space-3);
+}
+
+.tl-dot {
+  position: absolute;
+  top: 1.6rem;
+  left: -2.05rem;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-pink);
+  border: 3px solid var(--color-bg);
+  box-shadow: 0 0 0 2px var(--color-pink), 0 0 14px var(--color-pink);
+}
+
+.tl-now .tl-dot {
+  background: var(--color-cyan);
+  box-shadow: 0 0 0 2px var(--color-cyan), 0 0 18px var(--color-cyan);
+}
+
+.tl-future .tl-dot {
+  background: var(--color-bg);
+  box-shadow: 0 0 0 2px var(--color-cyan);
+}
+
+.tl-future .card {
+  border-style: dashed;
+  border-color: rgba(5, 217, 232, 0.6);
+}
+
+.tl-now .card {
+  border-color: var(--color-cyan);
+  box-shadow: 0 0 18px rgba(5, 217, 232, 0.25);
+}
+
+.tl-period {
+  display: inline-block;
+  margin-bottom: var(--space-1);
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 42, 109, 0.15);
+  border: 1px solid rgba(255, 42, 109, 0.6);
+  color: var(--color-text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.tl-now .tl-period {
+  background: rgba(5, 217, 232, 0.15);
+  border-color: var(--color-cyan);
+}
+
+/* desktop: centre line, cards alternate left and right */
+@media (min-width: 900px) {
+  .timeline {
+    padding-left: 0;
+  }
+
+  .timeline::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .timeline-item {
+    width: 50%;
+    padding-right: 2.5rem;
+  }
+
+  .timeline-item + .timeline-item {
+    margin-top: -4.5rem;
+  }
+
+  .timeline-item:nth-child(even) {
+    margin-left: 50%;
+    padding-right: 0;
+    padding-left: 2.5rem;
+  }
+
+  .tl-dot {
+    left: auto;
+    right: -9px;
+  }
+
+  .timeline-item:nth-child(even) .tl-dot {
+    right: auto;
+    left: -9px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .timeline::before {
+    animation: line-draw 1.4s ease-out both;
+  }
+
+  .tl-now .tl-dot {
+    animation: dot-pulse 1.6s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (min-width: 900px) {
+  .timeline::before {
+    animation-name: line-draw-centre;
+  }
+}
+
+@keyframes line-draw {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+
+@keyframes line-draw-centre {
+  from { transform: translateX(-50%) scaleY(0); }
+  to { transform: translateX(-50%) scaleY(1); }
+}
+
+@keyframes dot-pulse {
+  0%, 100% { box-shadow: 0 0 0 2px var(--color-cyan), 0 0 10px var(--color-cyan); }
+  50% { box-shadow: 0 0 0 6px rgba(5, 217, 232, 0.35), 0 0 26px var(--color-cyan); }
+}
+
+/* ---------- Studies: filters and flip cards ---------- */
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: var(--space-3);
+}
+
+.filter-btn {
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid rgba(5, 217, 232, 0.6);
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  border-color: var(--color-cyan);
+  box-shadow: var(--glow-cyan);
+}
+
+.filter-btn[aria-pressed="true"] {
+  background: var(--color-cyan);
+  color: var(--color-bg);
+  border-color: var(--color-cyan);
+  font-weight: 700;
+}
+
+@media (min-width: 700px) {
+  .card-grid.cols-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .card-grid.cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.flip-card {
+  position: relative;
+  padding: 0;
+  background: transparent;
+  border: none;
+  perspective: 1000px;
+  min-height: 230px;
+  margin-bottom: 0;
+}
+
+.flip-card[hidden] {
+  display: none;
+}
+
+.flip-inner {
+  display: grid;
+  height: 100%;
+  min-height: 230px;
+  transform-style: preserve-3d;
+  /* the rotating layer ignores the pointer, so hover is tested on the static card box
+     and cannot flicker while the card turns */
+  pointer-events: none;
+}
+
+.flip-face {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: var(--space-3);
+  padding-bottom: 3.2rem;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  border: 1px solid rgba(255, 42, 109, 0.45);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-front h2 {
+  font-size: 1.1rem;
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+  justify-content: center;
+  border-color: var(--color-cyan);
+  background: linear-gradient(160deg, #241050 0%, var(--color-surface) 100%);
+}
+
+.flip-back p {
+  color: var(--color-text);
+  margin: 0;
+}
+
+.area-icon {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-orange);
+  text-shadow: 0 0 8px rgba(255, 138, 61, 0.7);
+  line-height: 1;
+}
+
+.area-tag {
+  align-self: flex-start;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-cyan);
+}
+
+.flip-btn {
+  position: absolute;
+  right: 0.9rem;
+  bottom: 0.9rem;
+  z-index: 2;
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid rgba(255, 42, 109, 0.6);
+  border-radius: 999px;
+  padding: 0.25rem 0.8rem;
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.flip-btn:hover,
+.flip-btn[aria-pressed="true"] {
+  border-color: var(--color-pink);
+  box-shadow: var(--glow-pink);
+}
+
+.flip-card.is-flipped .flip-inner {
+  transform: rotateY(180deg);
+}
+
+@media (hover: hover) {
+  .flip-card:hover .flip-inner {
+    transform: rotateY(180deg);
+  }
+
+  .flip-card.is-flipped:hover .flip-inner {
+    transform: rotateY(180deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .flip-inner {
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}

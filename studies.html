@@ -41,38 +41,118 @@
     <h1 class="page-title" data-i18n="studies.title">Studies</h1>
     <p data-i18n="studies.intro">Courses I have taken at KBTU.</p>
 
-    <section class="card-grid cols-2" aria-label="Courses">
-      <article class="card">
-        <h2 data-i18n="studies.linear.title">Linear Algebra for Engineers</h2>
-        <p data-i18n="studies.linear.text">Vectors, matrices and linear systems used in engineering problems.</p>
+    <div class="filter-bar" role="group" data-i18n-aria="studies.filterAria" aria-label="Filter courses by area">
+      <button class="filter-btn" type="button" data-filter="all" aria-pressed="true" data-i18n="studies.areas.all">All</button>
+      <button class="filter-btn" type="button" data-filter="math" aria-pressed="false" data-i18n="studies.areas.math">Math</button>
+      <button class="filter-btn" type="button" data-filter="prog" aria-pressed="false" data-i18n="studies.areas.prog">Programming</button>
+      <button class="filter-btn" type="button" data-filter="data" aria-pressed="false" data-i18n="studies.areas.data">Data</button>
+      <button class="filter-btn" type="button" data-filter="web" aria-pressed="false" data-i18n="studies.areas.web">Web</button>
+    </div>
+
+    <section class="card-grid cols-4 flip-grid" aria-label="Courses" data-i18n-aria="studies.gridAria">
+      <article class="card flip-card" data-area="math">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="area-icon" aria-hidden="true">∑</span>
+            <span class="area-tag" data-i18n="studies.areas.math">Math</span>
+            <h2 data-i18n="studies.linear.title">Linear Algebra for Engineers</h2>
+          </div>
+          <div class="flip-face flip-back">
+            <p data-i18n="studies.linear.text">Vectors, matrices and linear systems used in engineering problems.</p>
+          </div>
+        </div>
+        <button class="flip-btn" type="button" aria-pressed="false" data-i18n="studies.flip">Flip ↻</button>
       </article>
-      <article class="card">
-        <h2 data-i18n="studies.discrete.title">Discrete Structures</h2>
-        <p data-i18n="studies.discrete.text">Logic, sets, relations, graphs and combinatorics for computer science.</p>
+      <article class="card flip-card" data-area="math">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="area-icon" aria-hidden="true">∑</span>
+            <span class="area-tag" data-i18n="studies.areas.math">Math</span>
+            <h2 data-i18n="studies.discrete.title">Discrete Structures</h2>
+          </div>
+          <div class="flip-face flip-back">
+            <p data-i18n="studies.discrete.text">Logic, sets, relations, graphs and combinatorics for computer science.</p>
+          </div>
+        </div>
+        <button class="flip-btn" type="button" aria-pressed="false" data-i18n="studies.flip">Flip ↻</button>
       </article>
-      <article class="card">
-        <h2 data-i18n="studies.pp1.title">Programming Principles 1</h2>
-        <p data-i18n="studies.pp1.text">Basics of programming in Python.</p>
+      <article class="card flip-card" data-area="prog">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="area-icon" aria-hidden="true">&lt;/&gt;</span>
+            <span class="area-tag" data-i18n="studies.areas.prog">Programming</span>
+            <h2 data-i18n="studies.pp1.title">Programming Principles 1</h2>
+          </div>
+          <div class="flip-face flip-back">
+            <p data-i18n="studies.pp1.text">Basics of programming in Python.</p>
+          </div>
+        </div>
+        <button class="flip-btn" type="button" aria-pressed="false" data-i18n="studies.flip">Flip ↻</button>
       </article>
-      <article class="card">
-        <h2 data-i18n="studies.pp2.title">Programming Principles 2</h2>
-        <p data-i18n="studies.pp2.text">Continued Python practice with larger programs.</p>
+      <article class="card flip-card" data-area="prog">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="area-icon" aria-hidden="true">&lt;/&gt;</span>
+            <span class="area-tag" data-i18n="studies.areas.prog">Programming</span>
+            <h2 data-i18n="studies.pp2.title">Programming Principles 2</h2>
+          </div>
+          <div class="flip-face flip-back">
+            <p data-i18n="studies.pp2.text">Continued Python practice with larger programs.</p>
+          </div>
+        </div>
+        <button class="flip-btn" type="button" aria-pressed="false" data-i18n="studies.flip">Flip ↻</button>
       </article>
-      <article class="card">
-        <h2 data-i18n="studies.alg.title">Algorithms and Data Structures</h2>
-        <p data-i18n="studies.alg.text">Classic data structures, sorting, searching and complexity.</p>
+      <article class="card flip-card" data-area="prog">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="area-icon" aria-hidden="true">&lt;/&gt;</span>
+            <span class="area-tag" data-i18n="studies.areas.prog">Programming</span>
+            <h2 data-i18n="studies.oop.title">Object-Oriented Programming and Design</h2>
+          </div>
+          <div class="flip-face flip-back">
+            <p data-i18n="studies.oop.text">Classes, inheritance and design principles.</p>
+          </div>
+        </div>
+        <button class="flip-btn" type="button" aria-pressed="false" data-i18n="studies.flip">Flip ↻</button>
       </article>
-      <article class="card">
-        <h2 data-i18n="studies.db.title">Databases</h2>
-        <p data-i18n="studies.db.text">Relational design and SQL (PostgreSQL).</p>
+      <article class="card flip-card" data-area="data">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="area-icon" aria-hidden="true">▦</span>
+            <span class="area-tag" data-i18n="studies.areas.data">Data</span>
+            <h2 data-i18n="studies.alg.title">Algorithms and Data Structures</h2>
+          </div>
+          <div class="flip-face flip-back">
+            <p data-i18n="studies.alg.text">Classic data structures, sorting, searching and complexity.</p>
+          </div>
+        </div>
+        <button class="flip-btn" type="button" aria-pressed="false" data-i18n="studies.flip">Flip ↻</button>
       </article>
-      <article class="card">
-        <h2 data-i18n="studies.web.title">Web Development</h2>
-        <p data-i18n="studies.web.text">Building websites with HTML, CSS and JavaScript.</p>
+      <article class="card flip-card" data-area="data">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="area-icon" aria-hidden="true">▦</span>
+            <span class="area-tag" data-i18n="studies.areas.data">Data</span>
+            <h2 data-i18n="studies.db.title">Databases</h2>
+          </div>
+          <div class="flip-face flip-back">
+            <p data-i18n="studies.db.text">Relational design and SQL (PostgreSQL).</p>
+          </div>
+        </div>
+        <button class="flip-btn" type="button" aria-pressed="false" data-i18n="studies.flip">Flip ↻</button>
       </article>
-      <article class="card">
-        <h2 data-i18n="studies.oop.title">Object-Oriented Programming and Design</h2>
-        <p data-i18n="studies.oop.text">Classes, inheritance and design principles.</p>
+      <article class="card flip-card" data-area="web">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="area-icon" aria-hidden="true">www</span>
+            <span class="area-tag" data-i18n="studies.areas.web">Web</span>
+            <h2 data-i18n="studies.web.title">Web Development</h2>
+          </div>
+          <div class="flip-face flip-back">
+            <p data-i18n="studies.web.text">Building websites with HTML, CSS and JavaScript.</p>
+          </div>
+        </div>
+        <button class="flip-btn" type="button" aria-pressed="false" data-i18n="studies.flip">Flip ↻</button>
       </article>
     </section>
   </main>

@@ -63,20 +63,25 @@
     "title": "Education & Plans",
     "kbtu": {
       "title": "KBTU — Bachelor's in Information Systems",
-      "text": "Kazakh-British Technical University (KBTU), Almaty — currently in the 3rd year."
+      "text": "Kazakh-British Technical University (KBTU), Almaty — currently in the 3rd year.",
+      "period": "2024 – now · 3rd year"
     },
     "nis": {
       "title": "Nazarbayev Intellectual School (NIS), Karaganda",
-      "text": "Studied in grades 7–12."
+      "text": "Studied in grades 7–12.",
+      "period": "2018–2024 · Grades 7–12"
     },
     "gym": {
       "title": "Gymnasium No. 93 (now named after Shakarim), Karaganda",
-      "text": "Studied in grades 1–6."
+      "text": "Studied in grades 1–6.",
+      "period": "2013–2018 · Grades 1–6"
     },
     "plans": {
       "title": "Plans",
-      "text": "To continue with a master's degree abroad, or in Kazakhstan, and to build a career in software development and information systems."
-    }
+      "text": "To continue with a master's degree abroad, or in Kazakhstan, and to build a career in software development and information systems.",
+      "period": "Next"
+    },
+    "timelineAria": "Education timeline"
   },
   "studies": {
     "title": "Studies",
@@ -112,7 +117,17 @@
     "oop": {
       "title": "Object-Oriented Programming and Design",
       "text": "Classes, inheritance and design principles."
-    }
+    },
+    "areas": {
+      "all": "All",
+      "math": "Math",
+      "prog": "Programming",
+      "data": "Data",
+      "web": "Web"
+    },
+    "flip": "Flip ↻",
+    "filterAria": "Filter courses by area",
+    "gridAria": "Courses"
   },
   "projects": {
     "title": "Projects",
