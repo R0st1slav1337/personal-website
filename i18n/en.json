@@ -57,7 +57,13 @@
         "text": "Sports, cars, games and music."
       }
     },
-    "photoAlt": "Photo of Rostislav"
+    "photoAlt": "Photo of Rostislav",
+    "skills": {
+      "title": "Skills",
+      "text": "Technologies I have used in my courses and projects.",
+      "langs": "Languages",
+      "tools": "Frameworks and tools"
+    }
   },
   "education": {
     "title": "Education & Plans",
@@ -96,11 +102,11 @@
     },
     "pp1": {
       "title": "Programming Principles 1",
-      "text": "Basics of programming in Python."
+      "text": "Basics of programming in C++."
     },
     "pp2": {
       "title": "Programming Principles 2",
-      "text": "Continued Python practice with larger programs."
+      "text": "Basics of Python and Pygame, including small games such as Snake and Racer."
     },
     "alg": {
       "title": "Algorithms and Data Structures",
@@ -112,11 +118,11 @@
     },
     "web": {
       "title": "Web Development",
-      "text": "Building websites with HTML, CSS and JavaScript."
+      "text": "Building websites with HTML, CSS, JavaScript and TypeScript."
     },
     "oop": {
       "title": "Object-Oriented Programming and Design",
-      "text": "Classes, inheritance and design principles."
+      "text": "Classes, inheritance and design principles in Java."
     },
     "areas": {
       "all": "All",
@@ -145,7 +151,7 @@
     },
     "unreal": {
       "name": "Unreal Engine course project",
-      "text": "My own game levels built with Blueprints in Unreal Engine.",
+      "text": "My own third-person platformer levels made with Blueprints: collectibles (coins, shield, jump boost, extra life), checkpoints saved across levels, hazards such as spikes and a pipe rolling along a spline, ragdoll deaths, a spline camera, HUD, main menu and a Game Over screen.",
       "tech": "Tech: Unreal Engine, Blueprints",
       "nolink": "No public link"
     },
@@ -163,12 +169,23 @@
       "title": "Sports before university",
       "swim": "Swimming",
       "run": "Athletics",
-      "box": "Boxing"
+      "box": "Boxing",
+      "years": {
+        "swim": "4 years",
+        "run": "3 years",
+        "box": "2 years"
+      }
     },
     "hobby": {
-      "title": "Cars and computers",
-      "text": "Cars, computer games and computers in general.",
-      "level": "Interest level"
+      "title": "Cars, hardware and games",
+      "text": "I like to understand how things work inside — under the hood and inside the PC case.",
+      "level": "Interest level",
+      "tags": {
+        "t1": "How they work",
+        "t2": "Types and models",
+        "t3": "Tuning and upgrades",
+        "t4": "Games"
+      }
     },
     "music": {
       "title": "Music",
@@ -184,6 +201,10 @@
         "g5": "Melodic hard rock",
         "g6": "Synthwave / retrowave"
       }
+    },
+    "games": {
+      "title": "Favourite games",
+      "note": "In no particular order"
     }
   },
   "contact": {

@@ -57,7 +57,13 @@
         "text": "Sport, voitures, jeux vidéo et musique."
       }
     },
-    "photoAlt": "Photo de Rostislav"
+    "photoAlt": "Photo de Rostislav",
+    "skills": {
+      "title": "Compétences",
+      "text": "Les technologies que j'ai utilisées dans mes cours et projets.",
+      "langs": "Langages",
+      "tools": "Frameworks et outils"
+    }
   },
   "education": {
     "title": "Études et projets d'avenir",
@@ -96,11 +102,11 @@
     },
     "pp1": {
       "title": "Principes de programmation 1",
-      "text": "Bases de la programmation en Python."
+      "text": "Bases de la programmation en C++."
     },
     "pp2": {
       "title": "Principes de programmation 2",
-      "text": "Suite de la pratique en Python avec des programmes plus grands."
+      "text": "Bases de Python et de Pygame, avec de petits jeux comme Snake et Racer."
     },
     "alg": {
       "title": "Algorithmes et structures de données",
@@ -112,11 +118,11 @@
     },
     "web": {
       "title": "Développement web",
-      "text": "Création de sites web avec HTML, CSS et JavaScript."
+      "text": "Création de sites web avec HTML, CSS, JavaScript et TypeScript."
     },
     "oop": {
       "title": "Programmation et conception orientées objet",
-      "text": "Classes, héritage et principes de conception."
+      "text": "Classes, héritage et principes de conception en Java."
     },
     "areas": {
       "all": "Tous",
@@ -145,7 +151,7 @@
     },
     "unreal": {
       "name": "Projet de cours sous Unreal Engine",
-      "text": "Mes propres niveaux de jeu créés avec les Blueprints d'Unreal Engine.",
+      "text": "Mes propres niveaux de jeu de plateforme à la troisième personne, créés avec les Blueprints : objets à collecter (pièces, bouclier, super saut, vie supplémentaire), points de contrôle conservés entre les niveaux, pièges comme des pics et un tuyau qui roule le long d'une spline, mort en ragdoll, caméra sur spline, HUD, menu principal et écran Game Over.",
       "tech": "Technologies : Unreal Engine, Blueprints",
       "nolink": "Pas de lien public"
     },
@@ -163,12 +169,23 @@
       "title": "Sport avant l'université",
       "swim": "Natation",
       "run": "Athlétisme",
-      "box": "Boxe"
+      "box": "Boxe",
+      "years": {
+        "swim": "4 ans",
+        "run": "3 ans",
+        "box": "2 ans"
+      }
     },
     "hobby": {
-      "title": "Voitures et ordinateurs",
-      "text": "Les voitures, les jeux vidéo et les ordinateurs en général.",
-      "level": "Niveau d'intérêt"
+      "title": "Voitures, matériel et jeux vidéo",
+      "text": "J'aime comprendre comment tout fonctionne à l'intérieur — sous le capot comme dans le boîtier du PC.",
+      "level": "Niveau d'intérêt",
+      "tags": {
+        "t1": "Fonctionnement",
+        "t2": "Types et modèles",
+        "t3": "Tuning et upgrades",
+        "t4": "Jeux"
+      }
     },
     "music": {
       "title": "Musique",
@@ -184,6 +201,10 @@
         "g5": "Hard rock mélodique",
         "g6": "Synthwave / retrowave"
       }
+    },
+    "games": {
+      "title": "Jeux préférés",
+      "note": "Sans ordre particulier"
     }
   },
   "contact": {

@@ -1718,3 +1718,96 @@ html[data-theme="contrast"] .hero {
 html[data-theme="contrast"] .hero-scenery {
   display: none;
 }
+
+/* ---------- Content update: tags, sport years, favourite games, skills ---------- */
+
+.dash-tags,
+.chips,
+.game-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.dash-tags {
+  justify-content: center;
+  margin-top: var(--space-1);
+}
+
+.dash-tags li {
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--color-cyan);
+  color: var(--color-cyan);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.sport-years {
+  margin-left: auto;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-orange);
+  color: var(--color-bg);
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.games-card {
+  grid-column: 1 / -1;
+}
+
+.games-note {
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.game-list li {
+  flex: 1 1 140px;
+  padding: 0.9rem 1rem;
+  border-radius: 10px 10px 16px 16px;
+  border: 2px solid var(--color-pink);
+  border-top-width: 8px;
+  background: linear-gradient(180deg, #2b2440, #1c1730);
+  color: var(--color-text);
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+.game-list li:nth-child(2n) { border-color: var(--color-cyan); }
+.game-list li:nth-child(3n) { border-color: var(--color-orange); }
+
+.skills {
+  margin-top: var(--space-4);
+}
+
+.skill-groups h3 {
+  margin: var(--space-2) 0 var(--space-1);
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-orange);
+  text-shadow: none;
+}
+
+.chips li {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 42, 109, 0.6);
+  background: rgba(255, 42, 109, 0.08);
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.chips li:hover {
+  border-color: var(--color-pink);
+  box-shadow: var(--glow-pink);
+}
