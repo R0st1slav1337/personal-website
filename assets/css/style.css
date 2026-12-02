@@ -726,7 +726,20 @@ html.i18n-loading body {
 }
 
 @keyframes vt-in {
-  from { opacity: 0; transform: translateY(16px); }
+  from { opacity: 0; }
+}
+
+/* Page entrance (D-15): the content slides up when it is actually shown. In KK / RU / FR the page is
+   hidden until its translations arrive, so on the live server the view transition finished on an
+   empty page; this animation starts only when the content becomes visible, in every language. */
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.i18n-loading) main {
+    animation: page-in 0.45s ease-out both;
+  }
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(18px); }
 }
 
 /* ---------- Reveal on scroll (classes added by reveal.js only) ---------- */
