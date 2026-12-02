@@ -27,10 +27,19 @@
 
   <main>
     <section class="error-page">
+      <p class="gameover" data-i18n="notfound.gameover">GAME OVER</p>
       <p class="error-code">404</p>
       <img class="error-photo" src="/assets/img/404-helmet.jpg" alt="Rostislav in a helmet, searching for the missing page" data-i18n-alt="notfound.photoAlt" width="220" height="220">
       <h1 data-i18n="notfound.title">Page not found</h1>
       <p data-i18n="notfound.text">The page you are looking for does not exist or has moved.</p>
+      <p class="insert-coin" data-i18n="notfound.coin">INSERT COIN</p>
+      <div class="continue-box">
+        <p class="continue-line"><span data-i18n="notfound.cont">CONTINUE?</span> <span class="countdown" id="countdown">10</span></p>
+        <div class="continue-actions">
+          <a class="btn" id="continue-now" href="/index.html" data-internal data-i18n="notfound.now">▶ Continue to Home</a>
+          <button class="tape-toggle" type="button" id="stay-here" data-i18n="notfound.stay">■ Stay here</button>
+        </div>
+      </div>
       <p data-i18n="notfound.go">Go to the home page:</p>
       <p class="footer-links">
         <a href="/index.html?lang=kk">ҚАЗ</a>

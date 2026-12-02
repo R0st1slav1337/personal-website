@@ -484,7 +484,7 @@ main {
 
 .error-code {
   font-family: var(--font-display);
-  font-size: 5rem;
+  font-size: 4rem;
   color: var(--color-cyan);
   text-shadow: var(--glow-cyan);
   margin: 0;
@@ -1565,4 +1565,155 @@ html.i18n-loading body {
 @keyframes needle-idle {
   from { transform: rotate(74deg); }
   to { transform: rotate(80deg); }
+}
+
+/* ---------- 404: GAME OVER ---------- */
+
+.gameover {
+  margin: 0;
+  font-size: clamp(2.2rem, 9vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--color-pink);
+  text-shadow: 0 0 8px var(--color-pink), 0 0 30px rgba(255, 42, 109, 0.7);
+}
+
+.insert-coin {
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--color-orange);
+}
+
+.continue-box {
+  display: inline-block;
+  margin: var(--space-2) 0 var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 2px dashed var(--color-cyan);
+  border-radius: var(--radius);
+}
+
+.continue-line {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--color-text);
+}
+
+.countdown {
+  display: inline-block;
+  min-width: 2ch;
+  color: var(--color-cyan);
+  text-shadow: var(--glow-cyan);
+}
+
+.continue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gameover {
+    animation: neon-flicker 3s linear infinite;
+  }
+
+  .insert-coin {
+    animation: blink 1s steps(2, start) infinite;
+  }
+}
+
+@keyframes neon-flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% { opacity: 1; }
+  20%, 24%, 55% { opacity: 0.35; }
+}
+
+/* ---------- Theme switcher (footer) ---------- */
+
+.theme-switch {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: var(--space-2) 0;
+}
+
+.theme-btn {
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid rgba(195, 182, 230, 0.5);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.theme-btn[aria-pressed="true"] {
+  background: var(--color-cyan);
+  border-color: var(--color-cyan);
+  color: var(--color-bg);
+  font-weight: 700;
+}
+
+/* Outrun Sunset: warm palette (contrast checked: text 15.4:1, muted 11.7:1, pink 5.8:1 on surface) */
+html[data-theme="sunset"] {
+  --color-bg: #1c0a1e;
+  --color-surface: #2e1030;
+  --color-pink: #ff5c8a;
+  --color-magenta: #ff6b35;
+  --color-orange: #ffc94d;
+  --color-cyan: #ffc94d;
+  --color-text: #fff1e6;
+  --color-muted: #f0cfc4;
+  --glow-pink: 0 0 6px rgba(255, 92, 138, 0.55), 0 0 18px rgba(255, 92, 138, 0.3);
+  --glow-cyan: 0 0 6px rgba(255, 201, 77, 0.55), 0 0 18px rgba(255, 201, 77, 0.3);
+}
+
+/* same light distribution as the neon hero: text sits on the dark part, bright colours only at the horizon */
+html[data-theme="sunset"] .hero {
+  background: linear-gradient(180deg, #1c0a1e 0%, #3a0d2e 45%, #7a1f4a 70%, #ff6b35 88%, #ffc94d 100%);
+}
+
+html[data-theme="sunset"] .hero-grid {
+  background-image:
+    linear-gradient(rgba(255, 92, 138, 0.9) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255, 92, 138, 0.9) 2px, transparent 2px);
+  filter: drop-shadow(0 0 3px rgba(255, 92, 138, 0.8));
+}
+
+/* High contrast: no glow, pure black, brighter accents (text 21:1, accents at least 7.7:1) */
+html[data-theme="contrast"] {
+  --color-bg: #000000;
+  --color-surface: #111111;
+  --color-pink: #ff7aa8;
+  --color-magenta: #ff7aa8;
+  --color-orange: #ffb366;
+  --color-cyan: #5ff4ff;
+  --color-text: #ffffff;
+  --color-muted: #e6e6e6;
+  --glow-pink: none;
+  --glow-cyan: none;
+}
+
+html[data-theme="contrast"] *,
+html[data-theme="contrast"] *::before,
+html[data-theme="contrast"] *::after {
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="contrast"] .card,
+html[data-theme="contrast"] .flip-face,
+html[data-theme="contrast"] .cart-body {
+  border-color: #ffffff;
+}
+
+html[data-theme="contrast"] .hero {
+  background: #000000;
+}
+
+html[data-theme="contrast"] .hero-scenery {
+  display: none;
 }

@@ -218,7 +218,7 @@
       "heading": "Privacy",
       "p1": "This website does not use cookies for tracking, analytics or advertising.",
       "p2": "The contact form does not store your data; it only opens your own email app.",
-      "p3": "The selected language is saved in your browser so the site opens in the same language next time.",
+      "p3": "The selected language and colour theme are saved in your browser so the site opens the same way next time.",
       "p4": "Photos of other people are published only with their permission.",
       "p5": "Fonts are loaded from Google Fonts, so your browser sends a request (including your IP address) to Google."
     },
@@ -228,6 +228,17 @@
     "title": "Page not found",
     "text": "The page you are looking for does not exist or has moved.",
     "go": "Go to the home page:",
-    "photoAlt": "Rostislav in a helmet, searching for the missing page"
+    "photoAlt": "Rostislav in a helmet, searching for the missing page",
+    "gameover": "GAME OVER",
+    "coin": "INSERT COIN",
+    "cont": "CONTINUE?",
+    "now": "▶ Continue to Home",
+    "stay": "■ Stay here"
+  },
+  "theme": {
+    "label": "Theme",
+    "neon": "Neon Night",
+    "sunset": "Outrun Sunset",
+    "contrast": "High contrast"
   }
 }
