@@ -40,25 +40,53 @@
   <main>
     <h1 class="page-title" data-i18n="projects.title">Projects</h1>
 
-    <section class="card-grid" aria-label="Projects">
-      <article class="card">
-        <h2 data-i18n="projects.gametracker.name">GameTracker</h2>
-        <p data-i18n="projects.gametracker.text">Team course project: browse a video game library from the RAWG API, rate and review games, and keep a personal list (completed / playing / want to play).</p>
-        <p class="tech" data-i18n="projects.gametracker.tech">Tech: Angular, Django REST Framework, SQLite, RAWG API</p>
-        <a href="https://github.com/R0st1slav1337/GameTracker" target="_blank" rel="noopener noreferrer" data-i18n="projects.gametracker.link">GitHub repository</a>
-      </article>
-      <article class="card">
-        <h2 data-i18n="projects.doctor.name">Online Doctor Appointment System</h2>
-        <p data-i18n="projects.doctor.text">Team semester project; my role: Application &amp; Development. Patients book appointments with doctors of different specialties and can cancel or reschedule them.</p>
-        <p class="tech" data-i18n="projects.doctor.tech">Tech: Angular, Django REST Framework, PostgreSQL</p>
-        <a href="https://github.com/R0st1slav1337/Doctor-Appointment-Online-System" target="_blank" rel="noopener noreferrer" data-i18n="projects.doctor.link">GitHub repository</a>
-      </article>
-      <article class="card">
-        <h2 data-i18n="projects.unreal.name">Unreal Engine course project</h2>
-        <p data-i18n="projects.unreal.text">My own game levels built with Blueprints in Unreal Engine.</p>
-        <p class="tech" data-i18n="projects.unreal.tech">Tech: Unreal Engine, Blueprints</p>
-        <p data-i18n="projects.unreal.nolink">No public link</p>
-      </article>
+    <section class="arcade" aria-labelledby="arcade-title">
+      <div class="arcade-head">
+        <p class="arcade-player" data-i18n="projects.arcade.player">PLAYER 1: ROSTISLAV</p>
+        <h2 class="arcade-title" id="arcade-title" data-i18n="projects.arcade.title">SELECT YOUR GAME</h2>
+        <p class="arcade-press" data-i18n="projects.arcade.press">PRESS START</p>
+      </div>
+      <div class="cart-grid">
+        <article class="cart reveal-item cart--cyan">
+          <div class="cart-body">
+            <div class="cart-grooves" aria-hidden="true"></div>
+            <div class="cart-label">
+              <span class="cart-badge" data-i18n="projects.arcade.team">TEAM</span>
+              <span class="cart-art" aria-hidden="true">GT</span>
+            </div>
+            <h3 data-i18n="projects.gametracker.name">GameTracker</h3>
+            <p data-i18n="projects.gametracker.text">Team course project: browse a video game library from the RAWG API, rate and review games, and keep a personal list (completed / playing / want to play).</p>
+            <p class="tech" data-i18n="projects.gametracker.tech">Tech: Angular, Django REST Framework, SQLite, RAWG API</p>
+            <a class="cart-start" href="https://github.com/R0st1slav1337/GameTracker" target="_blank" rel="noopener noreferrer" data-i18n="projects.gametracker.link">▶ Open on GitHub</a>
+          </div>
+        </article>
+        <article class="cart reveal-item cart--pink">
+          <div class="cart-body">
+            <div class="cart-grooves" aria-hidden="true"></div>
+            <div class="cart-label">
+              <span class="cart-badge" data-i18n="projects.arcade.team">TEAM</span>
+              <span class="cart-art" aria-hidden="true">✚</span>
+            </div>
+            <h3 data-i18n="projects.doctor.name">Online Doctor Appointment System</h3>
+            <p data-i18n="projects.doctor.text">Team semester project; my role: Application &amp; Development. Patients book appointments with doctors of different specialties and can cancel or reschedule them.</p>
+            <p class="tech" data-i18n="projects.doctor.tech">Tech: Angular, Django REST Framework, PostgreSQL</p>
+            <a class="cart-start" href="https://github.com/R0st1slav1337/Doctor-Appointment-Online-System" target="_blank" rel="noopener noreferrer" data-i18n="projects.doctor.link">▶ Open on GitHub</a>
+          </div>
+        </article>
+        <article class="cart reveal-item cart--orange">
+          <div class="cart-body">
+            <div class="cart-grooves" aria-hidden="true"></div>
+            <div class="cart-label">
+              <span class="cart-badge" data-i18n="projects.arcade.solo">SOLO</span>
+              <span class="cart-art" aria-hidden="true">LVL 1</span>
+            </div>
+            <h3 data-i18n="projects.unreal.name">Unreal Engine course project</h3>
+            <p data-i18n="projects.unreal.text">My own game levels built with Blueprints in Unreal Engine.</p>
+            <p class="tech" data-i18n="projects.unreal.tech">Tech: Unreal Engine, Blueprints</p>
+            <p class="cart-nolink" data-i18n="projects.unreal.nolink">No public link</p>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
 

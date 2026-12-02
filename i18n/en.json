@@ -135,35 +135,55 @@
       "name": "GameTracker",
       "text": "Team course project: browse a video game library from the RAWG API, rate and review games, and keep a personal list (completed / playing / want to play).",
       "tech": "Tech: Angular, Django REST Framework, SQLite, RAWG API",
-      "link": "GitHub repository"
+      "link": "▶ Open on GitHub"
     },
     "doctor": {
       "name": "Online Doctor Appointment System",
       "text": "Team semester project; my role: Application & Development. Patients book appointments with doctors of different specialties and can cancel or reschedule them.",
       "tech": "Tech: Angular, Django REST Framework, PostgreSQL",
-      "link": "GitHub repository"
+      "link": "▶ Open on GitHub"
     },
     "unreal": {
       "name": "Unreal Engine course project",
       "text": "My own game levels built with Blueprints in Unreal Engine.",
       "tech": "Tech: Unreal Engine, Blueprints",
       "nolink": "No public link"
+    },
+    "arcade": {
+      "player": "PLAYER 1: ROSTISLAV",
+      "title": "SELECT YOUR GAME",
+      "press": "PRESS START",
+      "team": "TEAM",
+      "solo": "SOLO"
     }
   },
   "interests": {
     "title": "Interests",
     "sports": {
       "title": "Sports before university",
-      "text": "Swimming, athletics and boxing."
+      "swim": "Swimming",
+      "run": "Athletics",
+      "box": "Boxing"
     },
     "hobby": {
       "title": "Cars and computers",
-      "text": "Cars, computer games and computers in general."
+      "text": "Cars, computer games and computers in general.",
+      "level": "Interest level"
     },
     "music": {
       "title": "Music",
-      "text": "Pop-punk and emo, post-hardcore and metalcore, alternative rock, heavy and power metal, melodic hard rock, synthwave / retrowave.",
-      "fav": "Favourite artist: Magic Dance."
+      "fav": "Favourite artist: Magic Dance.",
+      "side": "SIDE A",
+      "play": "▶ Play",
+      "pause": "❚❚ Pause",
+      "tracks": {
+        "g1": "Pop-punk & emo",
+        "g2": "Post-hardcore & metalcore",
+        "g3": "Alternative rock",
+        "g4": "Heavy & power metal",
+        "g5": "Melodic hard rock",
+        "g6": "Synthwave / retrowave"
+      }
     }
   },
   "contact": {
