@@ -9,10 +9,10 @@
   } catch (e) { /* storage unavailable */ }
 
   var lang = new URLSearchParams(window.location.search).get('lang');
-  if (['kk', 'ru', 'en'].indexOf(lang) === -1) {
+  if (['kk', 'ru', 'en', 'fr'].indexOf(lang) === -1) {
     try { lang = localStorage.getItem('lang'); } catch (e) { lang = null; }
   }
-  if (lang === 'kk' || lang === 'ru') {
+  if (lang === 'kk' || lang === 'ru' || lang === 'fr') {
     var root = document.documentElement;
     root.classList.add('i18n-loading');
     // Safety net: never keep the page hidden if loading fails or is slow.

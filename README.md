@@ -1,6 +1,6 @@
 # Rostislav K. — Personal Portfolio
 
-A static, multilingual (Kazakh / Russian / English) personal website for Rostislav, a 3rd-year Information Systems student at KBTU (Almaty, Kazakhstan). Built with plain HTML5, CSS3 and vanilla JavaScript ES modules. No frameworks, no build step.
+A static, multilingual (Kazakh / Russian / English, plus optional French) personal website for Rostislav, a 3rd-year Information Systems student at KBTU (Almaty, Kazakhstan). Built with plain HTML5, CSS3 and vanilla JavaScript ES modules. No frameworks, no build step.
 
 ## File structure
 
@@ -16,6 +16,7 @@ contact.html        Contact form + Privacy statement
 i18n/en.json        English strings
 i18n/ru.json        Russian strings
 i18n/kk.json        Kazakh strings
+i18n/fr.json        French strings (additional language)
 assets/css/style.css
 assets/js/main.js   Single entry point for every page (no inline scripts, needed for the CSP)
 assets/js/lang-preload.js  Hides the page until KK/RU texts are applied (no English flash)
@@ -36,7 +37,7 @@ No build step is required. Any static file server works, for example:
 npx serve .
 ```
 
-Then open the printed local URL in a browser. Use `?lang=kk|ru|en` to test languages.
+Then open the printed local URL in a browser. Use `?lang=kk|ru|en|fr` to test languages.
 
 ## Deploy to InfinityFree
 
@@ -60,7 +61,7 @@ Both fonts are loaded from Google Fonts. The favicon is an original inline SVG i
 
 - Priority: `?lang=` URL parameter → `localStorage` key `lang` → `en`.
 - All translatable text uses `data-i18n` keys; `data-i18n-placeholder`, `data-i18n-aria` and `data-i18n-alt` cover attributes.
-- The three JSON files must always contain exactly the same keys.
+- All JSON language files must always contain exactly the same keys.
 - English text is also hard-coded in the HTML as a no-JS fallback.
 - The language chosen with the switcher is stored in the browser's localStorage (no cookies); a `?lang=` link shows its language without overwriting that choice.
 

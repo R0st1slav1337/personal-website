@@ -19,7 +19,7 @@ Static, multilingual (kk/ru/en) personal portfolio site for Rostislav K., hosted
 
 ```
 index.html education.html studies.html projects.html interests.html contact.html 404.html .htaccess
-i18n/{en,ru,kk}.json
+i18n/{en,ru,kk,fr}.json
 assets/css/style.css  assets/js/{i18n,nav,contact}.js  assets/img/profile.jpg
 README.md AGENTS.md LICENSE
 ```
@@ -27,7 +27,7 @@ README.md AGENTS.md LICENSE
 ## Conventions
 
 - Every translatable text node has `data-i18n="dotted.key"`; attributes use `data-i18n-placeholder` / `data-i18n-aria`; `<title>` and `<meta name="description">` are keyed too.
-- `i18n/en.json`, `i18n/ru.json`, `i18n/kk.json` must contain **exactly the same keys** at all times.
+- `i18n/en.json`, `i18n/ru.json`, `i18n/kk.json`, `i18n/fr.json` must contain **exactly the same keys** at all times.
 - English text is duplicated inline in HTML as a fallback if JS/JSON fails.
 - Language detection order: `?lang=` param → `localStorage["lang"]` → `en`. Switching reloads the same page with `?lang=xx`.
 - All internal links carry `data-internal` and get the current `?lang=` appended by `assets/js/i18n.js`.

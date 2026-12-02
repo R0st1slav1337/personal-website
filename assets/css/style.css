@@ -207,7 +207,8 @@ p {
   border-left: 3px solid var(--color-cyan);
 }
 
-@media (min-width: 768px) {
+/* full navigation only where 6 links + 4 language buttons fit on one line (KK/RU/FR labels are long) */
+@media (min-width: 1100px) {
   .menu-btn {
     display: none;
   }

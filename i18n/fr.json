@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": {
+      "404": "Page introuvable — Rostislav K.",
+      "home": "Rostislav K. — Accueil",
+      "education": "Études et projets d'avenir — Rostislav K.",
+      "studies": "Cours — Rostislav K.",
+      "projects": "Projets — Rostislav K.",
+      "interests": "Centres d'intérêt — Rostislav K.",
+      "contact": "Contact et confidentialité — Rostislav K."
+    },
+    "description": {
+      "404": "Cette page est introuvable.",
+      "home": "Site personnel de Rostislav, étudiant en 3e année de systèmes d'information à la KBTU à Almaty : études, cours, projets et centres d'intérêt.",
+      "education": "Parcours scolaire et projets de Rostislav : KBTU à Almaty, NIS de Karaganda, gymnase n° 93 et objectifs pour l'avenir.",
+      "studies": "Cours universitaires de Rostislav : programmation, algorithmes, bases de données, développement web et plus encore.",
+      "projects": "Projets de Rostislav : projets de cours et de semestre sur le suivi de jeux vidéo, la prise de rendez-vous médicaux et Unreal Engine.",
+      "interests": "Centres d'intérêt de Rostislav : sport, voitures, jeux vidéo, musique et synthwave.",
+      "contact": "Comment contacter Rostislav et comment ce site protège la vie privée."
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "education": "Études",
+    "studies": "Cours",
+    "projects": "Projets",
+    "interests": "Intérêts",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "lang": {
+    "aria": "Langue du site"
+  },
+  "footer": {
+    "github": "GitHub",
+    "email": "E-mail",
+    "privacy": "Confidentialité"
+  },
+  "home": {
+    "hero": {
+      "line": "Salut, je suis Rostislav — étudiant en 3e année de systèmes d'information à la KBTU, à Almaty.",
+      "line2": "J'aime les ordinateurs, les voitures et les jeux vidéo, et j'apprends à créer des logiciels pas à pas.",
+      "cta": "Voir les projets"
+    },
+    "cards": {
+      "heading": "Découvrir le site",
+      "education": {
+        "title": "Études",
+        "text": "Écoles et université, ainsi que mes projets pour l'avenir."
+      },
+      "projects": {
+        "title": "Projets",
+        "text": "Les projets de cours et de semestre auxquels j'ai participé."
+      },
+      "interests": {
+        "title": "Centres d'intérêt",
+        "text": "Sport, voitures, jeux vidéo et musique."
+      }
+    },
+    "photoAlt": "Photo de Rostislav"
+  },
+  "education": {
+    "title": "Études et projets d'avenir",
+    "kbtu": {
+      "title": "KBTU — Licence en systèmes d'information",
+      "text": "Université technique kazakho-britannique (KBTU), Almaty — actuellement en 3e année.",
+      "period": "2024 – aujourd'hui · 3e année"
+    },
+    "nis": {
+      "title": "École intellectuelle Nazarbayev (NIS), Karaganda",
+      "text": "Scolarité de la 7e à la 12e classe.",
+      "period": "2018–2024 · 7e–12e classe"
+    },
+    "gym": {
+      "title": "Gymnase n° 93 (aujourd'hui nommé d'après Shakarim), Karaganda",
+      "text": "Scolarité de la 1re à la 6e classe.",
+      "period": "2013–2018 · 1re–6e classe"
+    },
+    "plans": {
+      "title": "Projets",
+      "text": "Poursuivre avec un master à l'étranger ou au Kazakhstan, et construire une carrière dans le développement logiciel et les systèmes d'information.",
+      "period": "Ensuite"
+    },
+    "timelineAria": "Parcours scolaire"
+  },
+  "studies": {
+    "title": "Cours",
+    "intro": "Les cours que j'ai suivis à la KBTU.",
+    "linear": {
+      "title": "Algèbre linéaire pour ingénieurs",
+      "text": "Vecteurs, matrices et systèmes linéaires utilisés dans les problèmes d'ingénierie."
+    },
+    "discrete": {
+      "title": "Structures discrètes",
+      "text": "Logique, ensembles, relations, graphes et combinatoire pour l'informatique."
+    },
+    "pp1": {
+      "title": "Principes de programmation 1",
+      "text": "Bases de la programmation en Python."
+    },
+    "pp2": {
+      "title": "Principes de programmation 2",
+      "text": "Suite de la pratique en Python avec des programmes plus grands."
+    },
+    "alg": {
+      "title": "Algorithmes et structures de données",
+      "text": "Structures de données classiques, tri, recherche et complexité."
+    },
+    "db": {
+      "title": "Bases de données",
+      "text": "Conception relationnelle et SQL (PostgreSQL)."
+    },
+    "web": {
+      "title": "Développement web",
+      "text": "Création de sites web avec HTML, CSS et JavaScript."
+    },
+    "oop": {
+      "title": "Programmation et conception orientées objet",
+      "text": "Classes, héritage et principes de conception."
+    },
+    "areas": {
+      "all": "Tous",
+      "math": "Maths",
+      "prog": "Programmation",
+      "data": "Données",
+      "web": "Web"
+    },
+    "flip": "Retourner ↻",
+    "filterAria": "Filtrer les cours par domaine",
+    "gridAria": "Cours"
+  },
+  "projects": {
+    "title": "Projets",
+    "gametracker": {
+      "name": "GameTracker",
+      "text": "Projet de cours en équipe : parcourir une bibliothèque de jeux vidéo via l'API RAWG, noter et commenter les jeux, et tenir une liste personnelle (terminé / en cours / à jouer).",
+      "tech": "Technologies : Angular, Django REST Framework, SQLite, RAWG API",
+      "link": "▶ Ouvrir sur GitHub"
+    },
+    "doctor": {
+      "name": "Système de prise de rendez-vous médicaux en ligne",
+      "text": "Projet de semestre en équipe ; mon rôle : Application & Development. Les patients prennent rendez-vous chez des médecins de différentes spécialités et peuvent annuler ou déplacer leur rendez-vous.",
+      "tech": "Technologies : Angular, Django REST Framework, PostgreSQL",
+      "link": "▶ Ouvrir sur GitHub"
+    },
+    "unreal": {
+      "name": "Projet de cours sous Unreal Engine",
+      "text": "Mes propres niveaux de jeu créés avec les Blueprints d'Unreal Engine.",
+      "tech": "Technologies : Unreal Engine, Blueprints",
+      "nolink": "Pas de lien public"
+    },
+    "arcade": {
+      "player": "JOUEUR 1 : ROSTISLAV",
+      "title": "CHOISIS TON JEU",
+      "press": "APPUIE SUR START",
+      "team": "ÉQUIPE",
+      "solo": "SOLO"
+    }
+  },
+  "interests": {
+    "title": "Centres d'intérêt",
+    "sports": {
+      "title": "Sport avant l'université",
+      "swim": "Natation",
+      "run": "Athlétisme",
+      "box": "Boxe"
+    },
+    "hobby": {
+      "title": "Voitures et ordinateurs",
+      "text": "Les voitures, les jeux vidéo et les ordinateurs en général.",
+      "level": "Niveau d'intérêt"
+    },
+    "music": {
+      "title": "Musique",
+      "fav": "Artiste préféré : Magic Dance.",
+      "side": "FACE A",
+      "play": "▶ Lecture",
+      "pause": "❚❚ Pause",
+      "tracks": {
+        "g1": "Pop-punk et emo",
+        "g2": "Post-hardcore et metalcore",
+        "g3": "Rock alternatif",
+        "g4": "Heavy et power metal",
+        "g5": "Hard rock mélodique",
+        "g6": "Synthwave / retrowave"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact et confidentialité",
+    "email": {
+      "label": "E-mail"
+    },
+    "github": {
+      "label": "GitHub"
+    },
+    "form": {
+      "heading": "Envoyer un message",
+      "name": {
+        "placeholder": "Votre nom",
+        "error": "Veuillez saisir votre nom."
+      },
+      "email": {
+        "placeholder": "vous@exemple.com",
+        "error": "Veuillez saisir une adresse e-mail valide."
+      },
+      "message": {
+        "placeholder": "Écrivez votre message ici",
+        "error": "Le message doit contenir au moins 10 caractères."
+      },
+      "submit": "Ouvrir l'application e-mail",
+      "note": "L'envoi du formulaire ouvre votre propre application e-mail. Rien n'est enregistré ni envoyé à un serveur.",
+      "nameLabel": "Nom",
+      "emailLabel": "E-mail",
+      "messageLabel": "Message"
+    },
+    "privacy": {
+      "heading": "Confidentialité",
+      "p1": "Ce site n'utilise pas de cookies de suivi, d'analyse ou de publicité.",
+      "p2": "Le formulaire de contact n'enregistre pas vos données ; il ouvre seulement votre application e-mail.",
+      "p3": "La langue et le thème de couleurs choisis sont enregistrés dans votre navigateur, pour que le site s'ouvre de la même façon la prochaine fois.",
+      "p4": "Les photos d'autres personnes ne sont publiées qu'avec leur permission.",
+      "p5": "Les polices sont chargées depuis Google Fonts : votre navigateur envoie donc une requête (avec votre adresse IP) à Google."
+    },
+    "channels": "Contact"
+  },
+  "notfound": {
+    "title": "Page introuvable",
+    "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "go": "Aller à la page d'accueil :",
+    "photoAlt": "Rostislav avec un casque, à la recherche de la page perdue",
+    "gameover": "GAME OVER",
+    "coin": "INSÉREZ UNE PIÈCE",
+    "cont": "CONTINUER ?",
+    "now": "▶ Retour à l'accueil",
+    "stay": "■ Rester ici"
+  },
+  "theme": {
+    "label": "Thème",
+    "neon": "Nuit néon",
+    "sunset": "Coucher de soleil",
+    "contrast": "Contraste élevé"
+  }
+}

@@ -2,11 +2,11 @@ let currentLang = 'en';
 
 function detectLang() {
   const urlLang = new URLSearchParams(window.location.search).get('lang');
-  if (urlLang && ['kk', 'ru', 'en'].includes(urlLang)) return urlLang;
+  if (urlLang && ['kk', 'ru', 'en', 'fr'].includes(urlLang)) return urlLang;
 
   try {
     const saved = localStorage.getItem('lang');
-    if (saved && ['kk', 'ru', 'en'].includes(saved)) return saved;
+    if (saved && ['kk', 'ru', 'en', 'fr'].includes(saved)) return saved;
   } catch (err) {
     /* localStorage unavailable */
   }
