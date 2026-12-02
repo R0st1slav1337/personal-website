@@ -39,9 +39,16 @@
 
   <main>
     <section class="hero" aria-labelledby="hero-name">
-      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-scenery" aria-hidden="true">
+        <div class="hero-stars"></div>
+        <div class="hero-mountains"></div>
+        <div class="hero-grid"></div>
+      </div>
       <div class="hero-content">
-        <img class="hero-photo" src="assets/img/profile.jpg" alt="Photo of Rostislav" data-i18n-alt="home.photoAlt" width="170" height="170">
+        <div class="hero-sun-wrap">
+          <div class="hero-sun" aria-hidden="true"></div>
+          <img class="hero-photo" src="assets/img/profile.jpg" alt="Photo of Rostislav" data-i18n-alt="home.photoAlt" width="170" height="170">
+        </div>
         <h1 class="hero-name" id="hero-name">Rostislav K.</h1>
         <div class="hero-text">
           <p data-i18n="home.hero.line">Hi, I'm Rostislav — a 3rd-year Information Systems student at KBTU in Almaty.</p>
