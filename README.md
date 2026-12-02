@@ -73,3 +73,14 @@ Both fonts are loaded from Google Fonts. The favicon is an original inline SVG i
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Automated checks
+
+[![Site checks](https://github.com/R0st1slav1337/personal-website/actions/workflows/checks.yml/badge.svg)](https://github.com/R0st1slav1337/personal-website/actions/workflows/checks.yml)
+
+Every push runs `.github/workflows/checks.yml` on GitHub Actions:
+
+1. `node scripts/check-site.mjs` (no dependencies): identical keys in all language files, every `data-i18n` key exists and every key is used, one `<h1>`, `lang`, charset and title on every page, alt text on every image, `rel="noopener"` on new-tab links, no inline scripts, handlers or style attributes (CSP), no TODO / lorem ipsum, no broken local links or assets.
+2. W3C Nu HTML Checker (via `html5validator`) on all HTML pages.
+
+Run the first check locally with `npm run check` or `node scripts/check-site.mjs`.

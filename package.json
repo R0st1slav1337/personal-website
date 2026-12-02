@@ -2,9 +2,10 @@
   "name": "rostislav-portfolio",
   "private": true,
   "version": "1.0.0",
-  "description": "Static multilingual portfolio site (KK/RU/EN) — no build step required",
+  "description": "Static multilingual portfolio site (KK/RU/EN/FR) — no build step required",
   "scripts": {
-    "start": "serve ."
+    "start": "serve .",
+    "check": "node scripts/check-site.mjs"
   },
   "devDependencies": {
     "serve": "^14.2.3"

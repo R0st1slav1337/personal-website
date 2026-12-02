@@ -1,0 +1,36 @@
+name: Site checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Translations, links, alt text, CSP rules
+        run: node scripts/check-site.mjs
+
+      - name: Set up Java (for the W3C Nu HTML Checker)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: W3C HTML validation (Nu HTML Checker via html5validator)
+        run: |
+          pip install html5validator
+          html5validator --root . --match "*.html"
