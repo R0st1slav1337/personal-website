@@ -467,6 +467,16 @@ main {
   font-weight: 600;
 }
 
+/* Error texts are in the HTML as translation sources; they are only shown for an invalid field,
+   so they never flash while the page or the translations are loading (D-14). */
+.form-field .error {
+  visibility: hidden;
+}
+
+.form-field [aria-invalid="true"] + .error {
+  visibility: visible;
+}
+
 .form-field input[aria-invalid="true"],
 .form-field textarea[aria-invalid="true"] {
   border-color: var(--color-orange);
